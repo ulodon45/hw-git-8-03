@@ -1,1 +1,7 @@
 #add file gitignore
+
+# Игнорировать все .pyc файлы
+*.pyc
+
+# Игнорировать директорию cache
+cache/
